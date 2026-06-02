@@ -1,0 +1,8 @@
+node_modules/
+dist/
+release/
+*.zip
+*.7z
+*.log
+.vite/
+*.tsbuildinfo
